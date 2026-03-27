@@ -22,7 +22,7 @@ describe('POST /add', () => {
   test('additionne deux nombres', async () => {
     const res = await request(app).post('/add').send({ a: 3, b: 5 });
     expect(res.statusCode).toBe(200);
-    expect(res.body.result).toBe(10);
+    expect(res.body.result).toBe(8);
   });
 
   test('retourne une erreur si les paramètres ne sont pas des nombres', async () => {
